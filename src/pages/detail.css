@@ -1,0 +1,272 @@
+.detail-bg {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #141414, #000 70%);
+  color: #fff;
+  padding-bottom: 120px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* ================= HERO ================= */
+.detail-hero {
+  position: relative;
+  height: 72vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.detail-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.05),
+    rgba(0,0,0,0.95)
+  );
+}
+
+.back-btn {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: rgba(0,0,0,0.6);
+  border: 1px solid #2a2a2a;
+  color: #fff;
+  font-size: 18px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  cursor: pointer;
+  z-index: 2;
+  transition: all 0.25s ease;
+}
+
+.back-btn:hover {
+  background: rgba(0,0,0,0.8);
+  transform: translateY(-1px);
+}
+
+/* HERO INFO */
+.hero-info {
+  position: absolute;
+  bottom: 38px;
+  left: 30px;
+  z-index: 2;
+  max-width: 70%;
+}
+
+.hero-info h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-info span {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* ================= CONTENT ================= */
+.detail-content {
+  padding: 42px 32px;
+}
+
+.detail-grid {
+  max-width: 1120px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 46px;
+}
+
+/* ================= LEFT ================= */
+.detail-left .poster {
+  width: 100%;
+  border-radius: 22px;
+  margin-bottom: 20px;
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.65);
+}
+
+.meta-box {
+  background: linear-gradient(180deg, #141414, #0c0c0c);
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid #222;
+}
+
+.meta-box div {
+  margin-bottom: 16px;
+}
+
+.meta-box small {
+  display: block;
+  font-size: 11px;
+  opacity: 0.55;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+  letter-spacing: 0.6px;
+}
+
+/* ================= RIGHT ================= */
+.detail-right h4 {
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ================= TICKET TYPE ================= */
+.ticket-type {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.ticket-type button {
+  background: linear-gradient(180deg, #151515, #0e0e0e);
+  border: 1px solid #2a2a2a;
+  border-radius: 20px;
+  padding: 18px;
+  text-align: left;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.ticket-type button:hover {
+  transform: translateY(-3px);
+  border-color: #444;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+}
+
+.ticket-type button strong {
+  font-size: 16px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ticket-type button span {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.ticket-type button small {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.ticket-type .active {
+  background: linear-gradient(180deg, #ffc107, #ffb300);
+  color: #000;
+  border-color: transparent;
+  box-shadow: 0 14px 34px rgba(255,193,7,0.45);
+}
+
+/* ================= QTY ================= */
+.ticket-qty-section {
+  margin-bottom: 26px;
+}
+
+.qty-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 18px;
+  padding: 18px 20px;
+}
+
+.qty-control button {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #1f1f1f;
+  transition: all 0.2s ease;
+}
+
+.qty-control button:hover {
+  background: #2a2a2a;
+}
+
+/* ================= PROMO ================= */
+.promo-box {
+  margin-top: 16px;
+  background: linear-gradient(180deg, #1c1c1c, #121212);
+  border: 1px dashed #ffc107;
+  padding: 16px 20px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+/* ================= SHOWTIME ================= */
+.showtime-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.showtime-grid button {
+  background: linear-gradient(180deg, #151515, #0f0f0f);
+  border: 1px solid #2a2a2a;
+  padding: 12px 20px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.showtime-grid button:hover {
+  transform: translateY(-2px);
+  border-color: #444;
+}
+
+.showtime-grid button.active {
+  background: linear-gradient(180deg, #ffc107, #ffb300);
+  color: #000;
+  border-color: transparent;
+  box-shadow: 0 12px 28px rgba(255,193,7,0.45);
+}
+
+/* ================= BOTTOM ================= */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, #0f0f0f, #090909);
+  border-top: 1px solid #222;
+  padding: 18px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+}
+
+.buy-btn {
+  background: linear-gradient(180deg, #ffc107, #ffb300);
+  padding: 14px 32px;
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: 0 12px 28px rgba(255,193,7,0.45);
+  transition: all 0.25s ease;
+}
+
+.buy-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-info h1 {
+    font-size: 28px;
+  }
+}

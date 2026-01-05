@@ -1,0 +1,278 @@
+/* ================= LOCK BODY ================= */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* ================= BASE ================= */
+.seat-bg {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  padding-bottom: 140px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= HEADER ================= */
+.seat-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+}
+
+.seat-header button {
+  background: none;
+  border: none;
+  color: #ffc107;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ================= MOVIE INFO ================= */
+.seat-movie {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  align-items: center;
+}
+
+.seat-movie img {
+  width: 72px;
+  border-radius: 10px;
+}
+
+.seat-movie h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.seat-movie small {
+  color: #aaa;
+}
+
+/* ================= SCREEN ================= */
+.screen-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0 28px;
+}
+
+.screen {
+  width: 70%;
+  max-width: 520px;
+  height: 26px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.08)
+  );
+  color: #aaa;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 4px;
+  border-radius: 0 0 120px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= SEAT SCROLL ================= */
+.seat-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+
+  display: flex;
+  justify-content: center; /* DESKTOP CENTER */
+  padding: 0 12px;
+}
+
+/* ================= SEAT AREA ================= */
+.seat-area {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 12px;
+
+  width: max-content;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ================= ROW ================= */
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* ================= ROW LABEL ================= */
+.row-label {
+  width: 22px;
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  flex-shrink: 0;
+}
+
+/* ================= AISLE ================= */
+.aisle {
+  width: 24px;
+  flex-shrink: 0;
+}
+
+/* ================= SEAT ================= */
+.seat {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #1b1b1b;
+  border: 1px solid #2a2a2a;
+  color: #aaa;
+  font-size: 9px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.seat:hover:not(.sold) {
+  transform: translateY(-2px);
+  border-color: #ffc107;
+}
+
+.seat.active {
+  background: #ffc107;
+  color: #000;
+  font-weight: 700;
+}
+
+.seat.sold {
+  background: #444;
+  border-color: #444;
+  color: #777;
+  cursor: not-allowed;
+}
+
+/* ================= LEGEND ================= */
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 22px 0;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.available {
+  background: #1b1b1b;
+  border: 1px solid #444;
+}
+
+.dot.active {
+  background: #ffc107;
+}
+
+.dot.sold {
+  background: #555;
+}
+
+/* ================= BOTTOM BAR ================= */
+.seat-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.seat-bottom div {
+  flex: 1;
+}
+
+.seat-bottom small {
+  font-size: 11px;
+  color: #888;
+}
+
+.seat-bottom strong {
+  display: block;
+  font-size: 14px;
+}
+
+/* ================= BUTTON ================= */
+.btn-next {
+  background: #ffc107;
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-next:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .seat {
+    width: 26px;
+    height: 26px;
+    font-size: 8px;
+  }
+
+  .aisle {
+    width: 18px;
+  }
+
+  .screen {
+    width: 90%;
+  }
+}
+
+/* ================= DESKTOP ================= */
+@media (min-width: 900px) {
+  .seat {
+    width: 36px;
+    height: 36px;
+    font-size: 10px;
+  }
+
+  .aisle {
+    width: 32px;
+  }
+}
